@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "globals": "^16.4.0",
+    "neostandard": "^0.12.2",
+    "vite": "^7.1.10",
+    "vite-plugin-web-extension": "^4.4.5"
+  }
+}
